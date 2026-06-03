@@ -1,18 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="52e1c525-c767-4ebb-a88a-6ec3defe0515" name="Changes" comment="" />
+    <list default="true" id="52e1c525-c767-4ebb-a88a-6ec3defe0515" name="Changes" comment="init commit">
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/InputReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/Map.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/Simulation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/Action.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateGrass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateHerbivore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreatePredator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateRock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateTree.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/SpawnAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Grass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Herbivore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Predator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Rock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Tree.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/MapRenderer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/MapRenderer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/entity/Entity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Entity.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="3Eb6nX20PnLnOwPO97iGo8gNF3L" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -23,14 +54,54 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Main.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/ZeGeorge/IdeaProjects/simulation_2d",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/ZeGeorge/IdeaProjects/SimulationOOP/src/src/Main.java",
+    "settings.editor.selected.configurable": "inlay.hints",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ZeGeorge\IdeaProjects\SimulationOOP\src" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ZeGeorge\IdeaProjects\SimulationOOP\src\petproject" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="petproject" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="petproject.Main" />
+      <module name="SimulationOOP" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="petproject.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -39,10 +110,25 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780435090429</updated>
+      <workItem from="1780435091473" duration="3851000" />
+      <workItem from="1780488873315" duration="21648000" />
     </task>
+    <task id="LOCAL-00001" summary="init commit">
+      <option name="closed" value="true" />
+      <created>1780435503409</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1780435503409</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="init commit" />
   </component>
 </project>
