@@ -98,21 +98,6 @@ HashMap<Coordinates, Entity>
 
 ---
 
-## Структура проекта
-
-```text
-src
-├── actions
-├── entity
-│   ├── creature
-│   └── staticobjects
-├── map
-├── pathfinding
-├── renderer
-└── simulation
-```
-
----
 
 ## Запуск проекта
 
