@@ -11,7 +11,7 @@ public class MapRenderer {
     public static final String EMPTY = "🔳";
 
 
-    public void render(Map map){
+    public void render(GameMap map){
         for (int x = 0; x < map.getSize() ; x++) {
             for (int y = 0; y < map.getSize(); y++) {
                Coordinates coordinates = new Coordinates(x,y);

@@ -1,6 +1,6 @@
 package petproject.actions;
 
-import petproject.Map;
+import petproject.GameMap;
 import petproject.entity.Rock;
 
 public class CreateRock extends SpawnAction<Rock>{
@@ -9,7 +9,7 @@ public class CreateRock extends SpawnAction<Rock>{
         return new Rock();
     }
 
-    public CreateRock(Map map) {
+    public CreateRock(GameMap map) {
         super(map,0.7F);
     }
 }

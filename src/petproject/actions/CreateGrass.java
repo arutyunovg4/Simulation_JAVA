@@ -1,6 +1,6 @@
 package petproject.actions;
 
-import petproject.Map;
+import petproject.GameMap;
 import petproject.entity.Grass;
 
 public class CreateGrass extends SpawnAction<Grass> {
@@ -9,7 +9,7 @@ public class CreateGrass extends SpawnAction<Grass> {
         return new Grass();
     }
 
-    public CreateGrass(Map map) {
-        super(map, 1.8F);
+    public CreateGrass(GameMap map) {
+        super(map, 2.0F);
     }
 }

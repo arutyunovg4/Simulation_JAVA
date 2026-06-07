@@ -5,26 +5,29 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="52e1c525-c767-4ebb-a88a-6ec3defe0515" name="Changes" comment="init commit">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/InputReader.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/Map.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/Simulation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/actions/Action.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateGrass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateHerbivore.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreatePredator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateRock.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/actions/CreateTree.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/actions/SpawnAction.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Grass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Herbivore.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Predator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Rock.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/petproject/entity/Tree.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/BFS.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/GameMap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/MoveCreatureAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petproject/actions/RegrowGrassAction.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/petproject/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/Map.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/petproject/MapRenderer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/MapRenderer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/Simulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/Simulation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/actions/Action.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/actions/Action.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/actions/CreateGrass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/actions/CreateGrass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/actions/CreateHerbivore.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/actions/CreateHerbivore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/actions/CreatePredator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/actions/CreatePredator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/actions/CreateRock.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/actions/CreateRock.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/actions/CreateTree.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/actions/CreateTree.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/actions/SpawnAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/actions/SpawnAction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/entity/Creature.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Creature.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/petproject/entity/Entity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Entity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/entity/Grass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Grass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/entity/Herbivore.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Herbivore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/entity/Predator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Predator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/entity/Rock.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Rock.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petproject/entity/Tree.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/petproject/entity/Tree.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,6 +37,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -60,7 +64,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/ZeGeorge/IdeaProjects/simulation_2d",
+    "last_opened_file_path": "C:/Users/ZeGeorge/IdeaProjects/LifeSimulation",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -112,6 +116,11 @@
       <updated>1780435090429</updated>
       <workItem from="1780435091473" duration="3851000" />
       <workItem from="1780488873315" duration="21648000" />
+      <workItem from="1780565445610" duration="20142000" />
+      <workItem from="1780671825264" duration="5482000" />
+      <workItem from="1780751369307" duration="8294000" />
+      <workItem from="1780783893383" duration="4643000" />
+      <workItem from="1780827983460" duration="19112000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -130,5 +139,15 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="init commit" />
     <option name="LAST_COMMIT_MESSAGE" value="init commit" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.NullPointerException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

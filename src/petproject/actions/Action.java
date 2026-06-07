@@ -1,10 +1,10 @@
 package petproject.actions;
 
-import petproject.Map;
+import petproject.GameMap;
 
 public abstract class Action {
 
-    public abstract void performAnAction(Map map);
+    public abstract void performAnAction(GameMap map);
 
 
 }

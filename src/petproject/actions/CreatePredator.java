@@ -1,11 +1,11 @@
 package petproject.actions;
 
-import petproject.Map;
+import petproject.GameMap;
 import petproject.entity.Predator;
 
 public class CreatePredator extends SpawnAction<Predator> {
 
-    public CreatePredator(Map map) {
+    public CreatePredator(GameMap map) {
         super(map, 0.3F);
     }
 

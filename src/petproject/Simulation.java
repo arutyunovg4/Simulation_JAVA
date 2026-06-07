@@ -4,29 +4,26 @@ import petproject.actions.*;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Scanner;
 
 public class Simulation {
 
-    InputReader reader = new InputReader();
+    private final GameMap map = new GameMap();
+    private final List<Action> initActions;
+    private final List<Action> turnActions;
+    private final Scanner scanner = new Scanner(System.in);
+    private final InputReader reader = new InputReader();
+    private final MapRenderer renderer = new MapRenderer();
     int mapSize = reader.inputMapSize();
-    private final Map map = new Map();
-    MapRenderer renderer = new MapRenderer();
+    private int turnCount;
 
-    Simulation(){
+    Simulation() {
         map.setSize(mapSize);
-    }
-    public void start(){
-        initWorld();
-        renderer.render(map);
+        this.initActions = getListOfInitActions(map);
+        this.turnActions = getListOfTurnActions();
     }
 
-    private void initWorld() {
-        for(Action action : getListOfInitActions(map)){
-            action.performAnAction(map);
-        }
-    }
-
-    private static List<Action> getListOfInitActions(Map map) {
+    private static List<Action> getListOfInitActions(GameMap map) {
         List<Action> actions = new ArrayList<>();
         actions.add(new CreateRock(map));
         actions.add(new CreateTree(map));
@@ -34,5 +31,44 @@ public class Simulation {
         actions.add(new CreatePredator(map));
         actions.add(new CreateHerbivore(map));
         return actions;
+    }
+
+    private static List<Action> getListOfTurnActions() {
+        List<Action> actions = new ArrayList<>();
+        actions.add(new MoveCreatureAction());
+        actions.add(new RegrowGrassAction());
+        return actions;
+    }
+
+
+    public void start() {
+        initWorld();
+        renderer.render(map);
+        while (true) {
+            System.out.println("Press Enter for next round");
+            String input = scanner.nextLine();
+            if (input.equalsIgnoreCase("q")) {
+                break;
+            }
+            System.out.println("Step number:" + turnCount++);
+            nextTurn();
+            renderer.render(map);
+
+        }
+        scanner.close();
+
+    }
+
+    private void initWorld() {
+        for (Action action : initActions) {
+            action.performAnAction(map);
+        }
+    }
+
+
+    private void nextTurn() {
+        for (Action action : turnActions) {
+            action.performAnAction(map);
+        }
     }
 }

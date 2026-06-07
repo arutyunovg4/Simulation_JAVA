@@ -1,6 +1,6 @@
 package petproject.actions;
 
-import petproject.Map;
+import petproject.GameMap;
 import petproject.entity.Tree;
 
 public class CreateTree extends SpawnAction<Tree>{
@@ -10,7 +10,7 @@ public class CreateTree extends SpawnAction<Tree>{
         return new Tree();
     }
 
-    public CreateTree(Map map) {
+    public CreateTree(GameMap map) {
         super(map, 0.7F);
     }
 }

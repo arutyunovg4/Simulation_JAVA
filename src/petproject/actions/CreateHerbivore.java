@@ -1,11 +1,11 @@
 package petproject.actions;
 
-import petproject.Map;
+import petproject.GameMap;
 import petproject.entity.Herbivore;
 
 public class CreateHerbivore extends SpawnAction<Herbivore> {
 
-    public CreateHerbivore(Map map) {
+    public CreateHerbivore(GameMap map) {
         super(map, 0.7F);
     }
 
